@@ -1,0 +1,17 @@
+body{
+font-family:Arial;
+background:#0a0f1c;
+color:white;
+margin:0;
+}
+
+nav{
+background:#111;
+padding:15px;
+}
+
+nav a{
+color:white;
+margin-right:15px;
+text-decoration:none;
+}

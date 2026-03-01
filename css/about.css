@@ -1,0 +1,9 @@
+.page{
+max-width:900px;
+margin:auto;
+padding:80px 20px;
+}
+
+.page h1{
+margin-bottom:20px;
+}
